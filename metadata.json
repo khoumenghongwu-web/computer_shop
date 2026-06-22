@@ -1,0 +1,6 @@
+{
+  "name": "Laptop_shop",
+  "description": "Premium cyber-themed laptops and tech accessories. Empowering gamers, creators, and developers with futuristic power and performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
